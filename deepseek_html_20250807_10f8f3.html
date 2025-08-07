@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高端域名出售 | 立即联系获取</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FullPage.js -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fullPage.js/4.0.15/fullpage.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fullPage.js/4.0.15/fullpage.min.js"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- ECharts -->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    
+    <style>
+        :root {
+            --burgundy: #800020;
+            --highlight: #ffffff;
+        }
+        
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: var(--burgundy);
+            color: white;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        
+        .section {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .aurora-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.1) 0%, rgba(128,0,32,0) 70%),
+                        radial-gradient(circle at 80% 70%, rgba(255,255,255,0.08) 0%, rgba(128,0,32,0) 60%);
+            z-index: -1;
+        }
+        
+        .highlight-text {
+            color: var(--highlight);
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+        
+        .domain-text {
+            font-size: 8rem;
+            font-weight: 900;
+            letter-spacing: -0.05em;
+        }
+        
+        .big-number {
+            font-size: 12rem;
+            font-weight: 900;
+            line-height: 0.8;
+        }
+        
+        .gradient-border {
+            position: relative;
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            border-radius: 12px;
+        }
+        
+        .gradient-border::after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, rgba(255,255,255,0.5), rgba(255,255,255,0.2), rgba(255,255,255,0.5));
+            border-radius: 12px;
+            z-index: -1;
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .slide-in {
+            animation: slideIn 1s ease-out forwards;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateY(100px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1.5s ease-in forwards;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .chart-container {
+            width: 100%;
+            height: 400px;
+            background: rgba(0, 0, 0, 0.15);
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .contact-card {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 30px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div id="fullpage">
+        <!-- 首页 -->
+        <div class="section">
+            <div class="aurora-bg"></div>
+            <div class="container mx-auto h-full flex flex-col justify-center items-center text-center px-4">
+                <div class="mb-8 fade-in">
+                    <h1 class="text-6xl md:text-8xl font-bold mb-6 highlight-text">域名出售</h1>
+                    <p class="text-xl md:text-3xl font-light opacity-80">高端精品域名 · 商业价值无限</p>
+                </div>
+                
+                <div class="domain-text highlight-text mb-12 slide-in">
+                    YOURDOMAIN.COM
+                </div>
+                
+                <div class="flex flex-col md:flex-row gap-6">
+                    <button class="gradient-border px-8 py-4 text-xl font-bold highlight-text pulse">
+                        立即联系 <i class="ml-2 fas fa-arrow-right"></i>
+                    </button>
+                    <button class="border border-white border-opacity-30 px-8 py-4 text-xl font-medium rounded-lg hover:bg-white hover:bg-opacity-10 transition">
+                        了解更多 <i class="ml-2 fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 价值部分 -->
+        <div class="section">
+            <div class="aurora-bg"></div>
+            <div class="container mx-auto h-full flex flex-col justify-center">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="fade-in">
+                        <h2 class="text-4xl md:text-6xl font-bold mb-8 highlight-text">域名价值分析</h2>
+                        <p class="text-xl opacity-80 mb-10 leading-relaxed">
+                            此域名具有极高的商业价值和品牌潜力。简短易记，全球通用，适用于各类商业项目。
+                            域名长度、关键词权重、SEO潜力等指标均处于顶级水平。
+                        </p>
+                        
+                        <div class="flex items-center gap-8">
+                            <div>
+                                <div class="big-number highlight-text">9.8</div>
+                                <p class="text-lg opacity-80">综合评分</p>
+                            </div>
+                            <div>
+                                <div class="big-number highlight-text">A+</div>
+                                <p class="text-lg opacity-80">评级</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chart-container fade-in" id="valueChart"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 优势部分 -->
+        <div class="section">
+            <div class="aurora-bg"></div>
+            <div class="container mx-auto h-full flex flex-col justify-center">
+                <h2 class="text-4xl md:text-6xl font-bold mb-16 text-center highlight-text">核心优势</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="gradient-border p-8 rounded-xl slide-in">
+                        <div class="text-6xl mb-6 highlight-text">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">简短易记</h3>
+                        <p class="opacity-80">
+                            仅由两个单词组成，长度适中，全球用户都能轻松记忆和输入。
+                        </p>
+                    </div>
+                    
+                    <div class="gradient-border p-8 rounded-xl slide-in" style="animation-delay: 0.2s">
+                        <div class="text-6xl mb-6 highlight-text">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">全球通用</h3>
+                        <p class="opacity-80">
+                            .com顶级域名，无地域限制，适用于全球范围内的商业项目。
+                        </p>
+                    </div>
+                    
+                    <div class="gradient-border p-8 rounded-xl slide-in" style="animation-delay: 0.4s">
+                        <div class="text-6xl mb-6 highlight-text">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">增值潜力</h3>
+                        <p class="opacity-80">
+                            随着时间推移，精品域名价值持续增长，是优质的数字资产投资。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 联系部分 -->
+        <div class="section">
+            <div class="aurora-bg"></div>
+            <div class="container mx-auto h-full flex flex-col justify-center items-center">
+                <h2 class="text-4xl md:text-6xl font-bold mb-6 text-center highlight-text">立即获取此域名</h2>
+                <p class="text-xl opacity-80 mb-16 max-w-2xl text-center">
+                    此高端域名目前可供出售，机会难得。请立即联系我们的域名经纪人获取报价和交易详情。
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
+                    <div class="contact-card p-8 fade-in">
+                        <div class="text-5xl mb-6 highlight-text text-center">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-center">邮件联系</h3>
+                        <p class="text-3xl font-bold highlight-text text-center mb-4">contact@domain.com</p>
+                        <p class="opacity-80 text-center">24小时内回复</p>
+                    </div>
+                    
+                    <div class="contact-card p-8 fade-in" style="animation-delay: 0.3s">
+                        <div class="text-5xl mb-6 highlight-text text-center">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-center">电话咨询</h3>
+                        <p class="text-3xl font-bold highlight-text text-center mb-4">+1 234 567 8900</p>
+                        <p class="opacity-80 text-center">工作日 9:00-18:00</p>
+                    </div>
+                </div>
+                
+                <div class="mt-16 text-center">
+                    <div class="inline-flex items-center gap-3 px-6 py-3 bg-white bg-opacity-10 rounded-full">
+                        <span class="flex h-3 w-3">
+                            <span class="animate-ping absolute inline-flex h-3 w-3 rounded-full bg-white opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-3 w-3 bg-white"></span>
+                        </span>
+                        <span>此域名正在热售中，机会有限</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 初始化 FullPage.js
+        new fullpage('#fullpage', {
+            autoScrolling: true,
+            scrollHorizontally: true,
+            navigation: true,
+            navigationPosition: 'right',
+            scrollingSpeed: 1000,
+            parallax: true,
+            responsiveWidth: 768,
+        });
+
+        // 初始化 ECharts
+        document.addEventListener('DOMContentLoaded', function() {
+            const chartDom = document.getElementById('valueChart');
+            const valueChart = echarts.init(chartDom);
+            
+            const option = {
+                backgroundColor: 'transparent',
+                grid: {
+                    left: '5%',
+                    right: '5%',
+                    bottom: '15%',
+                    top: '15%',
+                    containLabel: true
+                },
+                xAxis: {
+                    type: 'category',
+                    data: ['长度', '记忆性', '商业价值', 'SEO潜力', '稀缺性', '通用性'],
+                    axisLine: {
+                        lineStyle: {
+                            color: 'rgba(255,255,255,0.3)'
+                        }
+                    },
+                    axisLabel: {
+                        color: 'rgba(255,255,255,0.8)',
+                        fontSize: 12
+                    }
+                },
+                yAxis: {
+                    type: 'value',
+                    max: 10,
+                    axisLine: {
+                        show: false
+                    },
+                    splitLine: {
+                        lineStyle: {
+                            color: 'rgba(255,255,255,0.1)'
+                        }
+                    },
+                    axisLabel: {
+                        color: 'rgba(255,255,255,0.6)'
+                    }
+                },
+                series: [{
+                    data: [9.5, 9.8, 9.7, 9.3, 9.9, 9.6],
+                    type: 'line',
+                    smooth: true,
+                    symbol: 'circle',
+                    symbolSize: 10,
+                    lineStyle: {
+                        width: 4,
+                        color: '#ffffff'
+                    },
+                    itemStyle: {
+                        color: '#ffffff'
+                    },
+                    areaStyle: {
+                        color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+                            {offset: 0, color: 'rgba(255,255,255,0.3)'},
+                            {offset: 1, color: 'rgba(255,255,255,0.05)'}
+                        ])
+                    }
+                }]
+            };
+            
+            valueChart.setOption(option);
+            
+            // 响应式调整
+            window.addEventListener('resize', function() {
+                valueChart.resize();
+            });
+        });
+        
+        // 添加滚动动画
+        document.querySelectorAll('.fade-in, .slide-in').forEach(el => {
+            // 初始隐藏
+            if(el.classList.contains('fade-in')) el.style.opacity = 0;
+            if(el.classList.contains('slide-in')) {
+                el.style.opacity = 0;
+                el.style.transform = 'translateY(100px)';
+            }
+            
+            // 监听滚动事件显示
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        el.style.opacity = 1;
+                        if(el.classList.contains('slide-in')) {
+                            el.style.transform = 'translateY(0)';
+                        }
+                    }
+                });
+            });
+            
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
